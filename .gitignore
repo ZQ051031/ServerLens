@@ -1,0 +1,28 @@
+# 构建和编辑器文件
+/build/
+/dist/
+.build/
+*.app/
+*.dSYM/
+*.zip
+.DS_Store
+__pycache__/
+*.py[cod]
+.xcuserdata/
+xcuserdata/
+
+# 连接、密钥及本地测试输出
+.env
+.env.*
+.local/
+.ssh/
+*.pem
+*.key
+*.p12
+id_ed25519*
+id_rsa*
+known_hosts*
+connection.json
+servers.json
+*.log
+snapshot*.json
